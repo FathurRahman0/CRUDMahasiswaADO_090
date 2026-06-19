@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="CRUDMahasiswaaADO/CRUDMahasiswaaADO.csproj" Id="37ca6e86-19db-49a4-8bf1-abb068ddd8ea">
+    <Build Solution="Release|x64" Project="false" />
+  </Project>
+</Solution>
